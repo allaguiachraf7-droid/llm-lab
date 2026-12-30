@@ -12,6 +12,9 @@
 ## Étape 4
 <img width="1920" height="916" alt="{244C111A-1F81-466E-992D-B0E4643F9062}" src="https://github.com/user-attachments/assets/6a48660a-888c-4ed9-9c66-3998bb14d9a9" />
 
+<img width="1816" height="202" alt="{2313CD7E-033E-4034-BDFA-B3F470002FDC}" src="https://github.com/user-attachments/assets/d8172f92-9d21-4d3f-87e8-72c2404cbc23" />
+
+
 
 
 
