@@ -9,6 +9,9 @@
 ## Étape 3
 <img width="1445" height="216" alt="{2C4FDB02-CFEB-4E55-81FE-4E87819571DA}" src="https://github.com/user-attachments/assets/b6449ec2-4f26-4d0c-8bf1-6a6d3a7b4f2c" />
 
+## Étape 4
+<img width="1920" height="916" alt="{244C111A-1F81-466E-992D-B0E4643F9062}" src="https://github.com/user-attachments/assets/6a48660a-888c-4ed9-9c66-3998bb14d9a9" />
+
 
 
 
