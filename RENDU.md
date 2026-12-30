@@ -20,6 +20,9 @@ oublie le 31 mars et ajoute une information inventée.
 ## Étape 5
 <img width="1920" height="977" alt="{7FB5044D-F411-44B8-A88C-ADA7A51BF889}" src="https://github.com/user-attachments/assets/200fd8d9-2ba7-4af0-a000-3313c88edfb1" />
 
+<img width="1262" height="200" alt="{761ED13A-DDC3-4094-B497-25C64595B6DE}" src="https://github.com/user-attachments/assets/8efd9b57-40f9-4d82-b85e-7b2198654db3" />
+
+
 
 
 
