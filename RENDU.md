@@ -6,5 +6,9 @@
 <img width="1333" height="261" alt="{802C549D-57A3-4752-B5B4-FFAD4CA9C8D3}" src="https://github.com/user-attachments/assets/8df3d22b-72f1-414c-9f1e-b6ee8ecb14a5" />
 <img width="1917" height="898" alt="{2C2E830A-3BF3-40AC-A3F9-D46E8ABADCC9}" src="https://github.com/user-attachments/assets/e5926120-c99a-4c52-aae1-0584bdb802c0" />
 
+## Étape 3
+<img width="1445" height="216" alt="{2C4FDB02-CFEB-4E55-81FE-4E87819571DA}" src="https://github.com/user-attachments/assets/b6449ec2-4f26-4d0c-8bf1-6a6d3a7b4f2c" />
+
+
 
 
