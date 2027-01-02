@@ -56,9 +56,15 @@ Avec un nom par version , la  v1 est conservée quand on ajoute la v2. On peut d
 
 <img width="1920" height="925" alt="{96DE898C-C8B7-4086-BF85-100629043061}" src="https://github.com/user-attachments/assets/85a90aa4-60f7-41d3-b378-90bdd6684a8f" />
 
-## Partie 6
+
 Choie choisie : B
 <img width="1914" height="371" alt="{769A0734-39DD-4A07-99E8-7B1D736BA69C}" src="https://github.com/user-attachments/assets/c92f3fb4-fe3d-45ed-a19b-f4207b7eee6b" />
+
+## Partie 7
+<img width="890" height="247" alt="{EC887DD8-B907-40C6-BA63-D27416C1CCA1}" src="https://github.com/user-attachments/assets/7c388db5-7993-424c-98bf-e99d1827e28a" />
+<img width="1920" height="912" alt="{5E1F8ECA-0B01-4C78-A695-D82531400F3F}" src="https://github.com/user-attachments/assets/d871691b-6204-4fd6-b1ea-3d154029a6b2" />
+
+
 
 
 
