@@ -30,6 +30,10 @@ oublie le 31 mars et ajoute une information inventée.
 ## Partie 1
 <img width="939" height="412" alt="{0F5F7444-09BD-4CB6-A10C-64B44B85DC8D}" src="https://github.com/user-attachments/assets/549e3e84-d842-4905-bd5b-a0beb082debc" />
 
+## Partie 2
+<img width="1897" height="202" alt="{94147B44-A9E3-4C63-B1D4-C83307269C3B}" src="https://github.com/user-attachments/assets/868b7870-dbd7-489b-b2ee-2d1da4e18c52" />
+
+
 
 
 
