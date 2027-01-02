@@ -49,6 +49,16 @@ Le script s'arrête  et  le  fichier .env n'est pas modifié.
 **3. Pourquoi le modèle est-il nommé eps-assistant:v1 et non eps-assistant ?**
 Avec un nom par version , la  v1 est conservée quand on ajoute la v2. On peut donc revenir à la v1  rapidement
 
+## Partie 5
+
+<img width="708" height="181" alt="{98A9719A-AAA3-444E-B1F0-06503D3D6D9C}" src="https://github.com/user-attachments/assets/7a232c90-3d9f-4c26-b634-c80ae3dfe69c" />
+<img width="1327" height="292" alt="{12DB69AB-AF34-4676-9735-CBE042E2F6AA}" src="https://github.com/user-attachments/assets/dc19f6fd-2276-41a8-8f73-b62c46a876bb" />
+
+<img width="1920" height="925" alt="{96DE898C-C8B7-4086-BF85-100629043061}" src="https://github.com/user-attachments/assets/85a90aa4-60f7-41d3-b378-90bdd6684a8f" />
+
+
+
+
 
 
 
