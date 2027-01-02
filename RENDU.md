@@ -63,6 +63,10 @@ Choie choisie : B
 ## Partie 7
 <img width="890" height="247" alt="{EC887DD8-B907-40C6-BA63-D27416C1CCA1}" src="https://github.com/user-attachments/assets/7c388db5-7993-424c-98bf-e99d1827e28a" />
 <img width="1920" height="912" alt="{5E1F8ECA-0B01-4C78-A695-D82531400F3F}" src="https://github.com/user-attachments/assets/d871691b-6204-4fd6-b1ea-3d154029a6b2" />
+<img width="1131" height="226" alt="{391BCA0D-D096-4A3D-AF85-0ABFC992D30E}" src="https://github.com/user-attachments/assets/e28decfe-52aa-4449-98af-08eba59a787e" />
+<img width="1920" height="916" alt="{3343EF5C-D988-4430-B904-450DA6D4D06B}" src="https://github.com/user-attachments/assets/b1329c1a-8e21-485b-af6d-8e04273d8209" />
+
+
 
 
 
