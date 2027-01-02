@@ -33,6 +33,21 @@ oublie le 31 mars et ajoute une information inventée.
 ## Partie 2
 <img width="1897" height="202" alt="{94147B44-A9E3-4C63-B1D4-C83307269C3B}" src="https://github.com/user-attachments/assets/868b7870-dbd7-489b-b2ee-2d1da4e18c52" />
 
+## Partie 2
+
+<img width="1443" height="86" alt="{AC4A6B29-B60B-4BB5-B32F-03643591DFB3}" src="https://github.com/user-attachments/assets/0745ff2e-c94d-4a8d-ace0-527e9e5c438e" />
+
+## Partie 4
+**1. Pourquoi le script ne télécharge -t-il rien quand le modèle est déjà dans Ollama ? Qu'apporte  cela  pour un retour en arrière ?**
+
+Le modèle  est déjà là,  donc  le script ne le télécharge pas . Le retour en arrière est rapide.
+
+**2. Que  se passe-t-il si MODEL_SHA256 ne  correspond pas au fichier  ? Le .env est-il modifié  ?**
+
+Le script s'arrête  et  le  fichier .env n'est pas modifié.
+
+**3. Pourquoi le modèle est-il nommé eps-assistant:v1 et non eps-assistant ?**
+Avec un nom par version , la  v1 est conservée quand on ajoute la v2. On peut donc revenir à la v1  rapidement
 
 
 
